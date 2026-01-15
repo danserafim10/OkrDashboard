@@ -1,0 +1,146 @@
+/* OKR Dashboard Styles */
+
+.objective-card {
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    padding: 1rem;
+    background-color: #ffffff;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.objective-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    gap: 0.5rem;
+}
+
+.objective-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #080707;
+    margin: 0;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 0.125rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    background-color: #f3f2f2;
+    color: #3e3e3c;
+}
+
+.kr-item {
+    padding: 0.5rem 0;
+    font-size: 0.875rem;
+    color: #3e3e3c;
+    border-bottom: 1px solid #f3f2f2;
+}
+
+.kr-item:last-child {
+    border-bottom: none;
+}
+
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #080707;
+    margin-bottom: 1rem;
+    margin-top: 1.5rem;
+}
+
+.user-year-heading {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #706e6b;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+    .objectives-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Drag and Drop Styles */
+.objective-container {
+    border-radius: 0.5rem;
+    user-select: none;
+}
+
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #080707;
+    margin-bottom: 1rem;
+    margin-top: 1.5rem;
+    cursor: move;
+    cursor: grab;
+    transition: all 0.2s;
+    padding: 0.5rem;
+    margin-left: -0.5rem;
+    border-radius: 0.25rem;
+}
+
+.section-title:hover {
+    background-color: #f3f2f2;
+}
+
+.section-title:active {
+    cursor: grabbing;
+    opacity: 0.6;
+}
+
+.drag-icon {
+    margin-right: 0.5rem;
+    color: #706e6b;
+}
+
+/* Key Result Drag and Drop */
+.draggable-kr {
+    cursor: move;
+    cursor: grab;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    user-select: none;
+}
+
+.draggable-kr:hover {
+    background-color: #f3f2f2;
+    padding-left: 0.5rem;
+    margin-left: -0.5rem;
+    border-radius: 0.25rem;
+}
+
+.draggable-kr:active {
+    cursor: grabbing;
+    opacity: 0.6;
+}
+
+.kr-drag-handle {
+    color: #c9c7c5;
+    font-size: 0.875rem;
+    flex-shrink: 0;
+}
+
+.kr-name {
+    font-weight: 400;
+    flex: 1;
+}
+
+.kr-progress {
+    font-weight: 600;
+    color: #080707;
+}

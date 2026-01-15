@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>SelectYear</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Select Year</shortDescription>
+        <value>Select Year</value>
+    </labels>
+    <labels>
+        <fullName>SelectYear</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Select Year</shortDescription>
+        <value>Seleccionar Año</value>
+    </labels>
+    <labels>
+        <fullName>SelectYear</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Select Year</shortDescription>
+        <value>Sélectionner l année</value>
+    </labels>
+    <labels>
+        <fullName>SelectYear</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Select Year</shortDescription>
+        <value>Jahr auswählen</value>
+    </labels>
+    <labels>
+        <fullName>SelectUser</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Select User</shortDescription>
+        <value>Select User</value>
+    </labels>
+    <labels>
+        <fullName>SelectUser</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Select User</shortDescription>
+        <value>Seleccionar Usuario</value>
+    </labels>
+    <labels>
+        <fullName>SelectUser</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Select User</shortDescription>
+        <value>Sélectionner utilisateur</value>
+    </labels>
+    <labels>
+        <fullName>SelectUser</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Select User</shortDescription>
+        <value>Benutzer auswählen</value>
+    </labels>
+    <labels>
+        <fullName>User</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>User</shortDescription>
+        <value>User</value>
+    </labels>
+    <labels>
+        <fullName>User</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>User</shortDescription>
+        <value>Usuario</value>
+    </labels>
+    <labels>
+        <fullName>User</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>User</shortDescription>
+        <value>Utilisateur</value>
+    </labels>
+    <labels>
+        <fullName>User</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>User</shortDescription>
+        <value>Benutzer</value>
+    </labels>
+    <labels>
+        <fullName>Year</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Year</shortDescription>
+        <value>Year</value>
+    </labels>
+    <labels>
+        <fullName>Year</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Year</shortDescription>
+        <value>Año</value>
+    </labels>
+    <labels>
+        <fullName>Year</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Year</shortDescription>
+        <value>Année</value>
+    </labels>
+    <labels>
+        <fullName>Year</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Year</shortDescription>
+        <value>Jahr</value>
+    </labels>
+    <labels>
+        <fullName>NewAction</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>New Action</shortDescription>
+        <value>New action</value>
+    </labels>
+    <labels>
+        <fullName>NewAction</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>New Action</shortDescription>
+        <value>Nueva acción</value>
+    </labels>
+    <labels>
+        <fullName>NewAction</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>New Action</shortDescription>
+        <value>Nouvelle action</value>
+    </labels>
+    <labels>
+        <fullName>NewAction</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>New Action</shortDescription>
+        <value>Neue Aktion</value>
+    </labels>
+    <labels>
+        <fullName>Objective</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Objective</shortDescription>
+        <value>Objective</value>
+    </labels>
+    <labels>
+        <fullName>Objective</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Objective</shortDescription>
+        <value>Objetivo</value>
+    </labels>
+    <labels>
+        <fullName>Objective</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Objective</shortDescription>
+        <value>Objectif</value>
+    </labels>
+    <labels>
+        <fullName>Objective</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Objective</shortDescription>
+        <value>Ziel</value>
+    </labels>
+    <labels>
+        <fullName>KeyResult</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Key Result</shortDescription>
+        <value>Key Result</value>
+    </labels>
+    <labels>
+        <fullName>KeyResult</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Key Result</shortDescription>
+        <value>Resultado Clave</value>
+    </labels>
+    <labels>
+        <fullName>KeyResult</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Key Result</shortDescription>
+        <value>Résultat Clé</value>
+    </labels>
+    <labels>
+        <fullName>KeyResult</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Key Result</shortDescription>
+        <value>Schlüsselergebnis</value>
+    </labels>
+    <labels>
+        <fullName>Survey</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Survey</shortDescription>
+        <value>Survey</value>
+    </labels>
+    <labels>
+        <fullName>Survey</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Survey</shortDescription>
+        <value>Encuesta</value>
+    </labels>
+    <labels>
+        <fullName>Survey</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Survey</shortDescription>
+        <value>Enquête</value>
+    </labels>
+    <labels>
+        <fullName>Survey</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Survey</shortDescription>
+        <value>Umfrage</value>
+    </labels>
+    <labels>
+        <fullName>Review</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Review</shortDescription>
+        <value>Review</value>
+    </labels>
+    <labels>
+        <fullName>Review</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Review</shortDescription>
+        <value>Revisión</value>
+    </labels>
+    <labels>
+        <fullName>Review</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Review</shortDescription>
+        <value>Révision</value>
+    </labels>
+    <labels>
+        <fullName>Review</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Review</shortDescription>
+        <value>Überprüfung</value>
+    </labels>
+    <labels>
+        <fullName>GoogleReview</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Google Review</shortDescription>
+        <value>Google Review</value>
+    </labels>
+    <labels>
+        <fullName>GoogleReview</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Google Review</shortDescription>
+        <value>Reseña de Google</value>
+    </labels>
+    <labels>
+        <fullName>GoogleReview</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Google Review</shortDescription>
+        <value>Avis Google</value>
+    </labels>
+    <labels>
+        <fullName>GoogleReview</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Google Review</shortDescription>
+        <value>Google-Bewertung</value>
+    </labels>
+    <labels>
+        <fullName>CaseStudy</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Case Study</shortDescription>
+        <value>Case Study</value>
+    </labels>
+    <labels>
+        <fullName>CaseStudy</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Case Study</shortDescription>
+        <value>Caso de Estudio</value>
+    </labels>
+    <labels>
+        <fullName>CaseStudy</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Case Study</shortDescription>
+        <value>Étude de Cas</value>
+    </labels>
+    <labels>
+        <fullName>CaseStudy</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Case Study</shortDescription>
+        <value>Fallstudie</value>
+    </labels>
+    <labels>
+        <fullName>NewObjective</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>New Objective</shortDescription>
+        <value>New Objective</value>
+    </labels>
+    <labels>
+        <fullName>NewObjective</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>New Objective</shortDescription>
+        <value>Nuevo Objetivo</value>
+    </labels>
+    <labels>
+        <fullName>NewObjective</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>New Objective</shortDescription>
+        <value>Nouvel Objectif</value>
+    </labels>
+    <labels>
+        <fullName>NewObjective</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>New Objective</shortDescription>
+        <value>Neues Ziel</value>
+    </labels>
+    <labels>
+        <fullName>NewKeyResult</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>New Key Result</shortDescription>
+        <value>New Key Result</value>
+    </labels>
+    <labels>
+        <fullName>NewKeyResult</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>New Key Result</shortDescription>
+        <value>Nuevo Resultado Clave</value>
+    </labels>
+    <labels>
+        <fullName>NewKeyResult</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>New Key Result</shortDescription>
+        <value>Nouveau Résultat Clé</value>
+    </labels>
+    <labels>
+        <fullName>NewKeyResult</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>New Key Result</shortDescription>
+        <value>Neues Schlüsselergebnis</value>
+    </labels>
+    <labels>
+        <fullName>NewSurvey</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>New Survey</shortDescription>
+        <value>New Survey</value>
+    </labels>
+    <labels>
+        <fullName>NewSurvey</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>New Survey</shortDescription>
+        <value>Nueva Encuesta</value>
+    </labels>
+    <labels>
+        <fullName>NewSurvey</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>New Survey</shortDescription>
+        <value>Nouvelle Enquête</value>
+    </labels>
+    <labels>
+        <fullName>NewSurvey</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>New Survey</shortDescription>
+        <value>Neue Umfrage</value>
+    </labels>
+    <labels>
+        <fullName>NewReview</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>New Review</shortDescription>
+        <value>New Review</value>
+    </labels>
+    <labels>
+        <fullName>NewReview</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>New Review</shortDescription>
+        <value>Nueva Revisión</value>
+    </labels>
+    <labels>
+        <fullName>NewReview</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>New Review</shortDescription>
+        <value>Nouvelle Révision</value>
+    </labels>
+    <labels>
+        <fullName>NewReview</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>New Review</shortDescription>
+        <value>Neue Überprüfung</value>
+    </labels>
+    <labels>
+        <fullName>NewGoogleReview</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>New Google Review</shortDescription>
+        <value>New Google Review</value>
+    </labels>
+    <labels>
+        <fullName>NewGoogleReview</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>New Google Review</shortDescription>
+        <value>Nueva Reseña de Google</value>
+    </labels>
+    <labels>
+        <fullName>NewGoogleReview</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>New Google Review</shortDescription>
+        <value>Nouvel Avis Google</value>
+    </labels>
+    <labels>
+        <fullName>NewGoogleReview</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>New Google Review</shortDescription>
+        <value>Neue Google-Bewertung</value>
+    </labels>
+    <labels>
+        <fullName>NewCaseStudy</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>New Case Study</shortDescription>
+        <value>New Case Study</value>
+    </labels>
+    <labels>
+        <fullName>NewCaseStudy</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>New Case Study</shortDescription>
+        <value>Nuevo Caso de Estudio</value>
+    </labels>
+    <labels>
+        <fullName>NewCaseStudy</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>New Case Study</shortDescription>
+        <value>Nouvelle Étude de Cas</value>
+    </labels>
+    <labels>
+        <fullName>NewCaseStudy</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>New Case Study</shortDescription>
+        <value>Neue Fallstudie</value>
+    </labels>
+    <labels>
+        <fullName>Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Success</shortDescription>
+        <value>Success</value>
+    </labels>
+    <labels>
+        <fullName>Success</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Success</shortDescription>
+        <value>Éxito</value>
+    </labels>
+    <labels>
+        <fullName>Success</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Success</shortDescription>
+        <value>Succès</value>
+    </labels>
+    <labels>
+        <fullName>Success</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Success</shortDescription>
+        <value>Erfolg</value>
+    </labels>
+    <labels>
+        <fullName>Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error</shortDescription>
+        <value>Error</value>
+    </labels>
+    <labels>
+        <fullName>Error</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Error</shortDescription>
+        <value>Error</value>
+    </labels>
+    <labels>
+        <fullName>Error</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Error</shortDescription>
+        <value>Erreur</value>
+    </labels>
+    <labels>
+        <fullName>Error</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Error</shortDescription>
+        <value>Fehler</value>
+    </labels>
+    <labels>
+        <fullName>ObjectiveCreatedSuccess</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Objective Created Success</shortDescription>
+        <value>Objective {0} created successfully!</value>
+    </labels>
+    <labels>
+        <fullName>ObjectiveCreatedSuccess</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Objective Created Success</shortDescription>
+        <value>Objetivo {0} creado exitosamente!</value>
+    </labels>
+    <labels>
+        <fullName>ObjectiveCreatedSuccess</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Objective Created Success</shortDescription>
+        <value>Objectif {0} créé avec succès!</value>
+    </labels>
+    <labels>
+        <fullName>ObjectiveCreatedSuccess</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Objective Created Success</shortDescription>
+        <value>Ziel {0} erfolgreich erstellt!</value>
+    </labels>
+    <labels>
+        <fullName>KeyResultCreatedSuccess</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Key Result Created Success</shortDescription>
+        <value>Key Result {0} created successfully!</value>
+    </labels>
+    <labels>
+        <fullName>KeyResultCreatedSuccess</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Key Result Created Success</shortDescription>
+        <value>Resultado Clave {0} creado exitosamente!</value>
+    </labels>
+    <labels>
+        <fullName>KeyResultCreatedSuccess</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Key Result Created Success</shortDescription>
+        <value>Résultat Clé {0} créé avec succès!</value>
+    </labels>
+    <labels>
+        <fullName>KeyResultCreatedSuccess</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Key Result Created Success</shortDescription>
+        <value>Schlüsselergebnis {0} erfolgreich erstellt!</value>
+    </labels>
+    <labels>
+        <fullName>ActivityCreatedSuccess</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Activity Created Success</shortDescription>
+        <value>{0} created successfully!</value>
+    </labels>
+    <labels>
+        <fullName>ActivityCreatedSuccess</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Activity Created Success</shortDescription>
+        <value>{0} creado exitosamente!</value>
+    </labels>
+    <labels>
+        <fullName>ActivityCreatedSuccess</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Activity Created Success</shortDescription>
+        <value>{0} créé avec succès!</value>
+    </labels>
+    <labels>
+        <fullName>ActivityCreatedSuccess</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Activity Created Success</shortDescription>
+        <value>{0} erfolgreich erstellt!</value>
+    </labels>
+    <labels>
+        <fullName>ErrorProcessingData</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Processing Data</shortDescription>
+        <value>Error processing data: {0}</value>
+    </labels>
+    <labels>
+        <fullName>ErrorProcessingData</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Error Processing Data</shortDescription>
+        <value>Error al procesar datos: {0}</value>
+    </labels>
+    <labels>
+        <fullName>ErrorProcessingData</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Error Processing Data</shortDescription>
+        <value>Erreur de traitement des données: {0}</value>
+    </labels>
+    <labels>
+        <fullName>ErrorProcessingData</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Error Processing Data</shortDescription>
+        <value>Fehler bei der Datenverarbeitung: {0}</value>
+    </labels>
+    <labels>
+        <fullName>NoObjectivesFound</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Objectives Found</shortDescription>
+        <value>No objectives found for the selected filters.</value>
+    </labels>
+    <labels>
+        <fullName>NoObjectivesFound</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>No Objectives Found</shortDescription>
+        <value>No se encontraron objetivos para los filtros seleccionados.</value>
+    </labels>
+    <labels>
+        <fullName>NoObjectivesFound</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>No Objectives Found</shortDescription>
+        <value>Aucun objectif trouvé pour les filtres sélectionnés.</value>
+    </labels>
+    <labels>
+        <fullName>NoObjectivesFound</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>No Objectives Found</shortDescription>
+        <value>Keine Ziele für die ausgewählten Filter gefunden.</value>
+    </labels>
+    <labels>
+        <fullName>QuarterObjective</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Quarter Objective</shortDescription>
+        <value>Quarter Objective</value>
+    </labels>
+    <labels>
+        <fullName>QuarterObjective</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Quarter Objective</shortDescription>
+        <value>Objetivo Trimestral</value>
+    </labels>
+    <labels>
+        <fullName>QuarterObjective</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Quarter Objective</shortDescription>
+        <value>Objectif Trimestriel</value>
+    </labels>
+    <labels>
+        <fullName>QuarterObjective</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Quarter Objective</shortDescription>
+        <value>Quartalsziel</value>
+    </labels>
+    <labels>
+        <fullName>Close</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Close</shortDescription>
+        <value>Close</value>
+    </labels>
+    <labels>
+        <fullName>Close</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Close</shortDescription>
+        <value>Cerrar</value>
+    </labels>
+    <labels>
+        <fullName>Close</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Close</shortDescription>
+        <value>Fermer</value>
+    </labels>
+    <labels>
+        <fullName>Close</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Close</shortDescription>
+        <value>Schließen</value>
+    </labels>
+    <labels>
+        <fullName>KeyResultTooltip</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Key Result Tooltip</shortDescription>
+        <value>Key Result</value>
+    </labels>
+    <labels>
+        <fullName>KeyResultTooltip</fullName>
+        <language>es</language>
+        <protected>false</protected>
+        <shortDescription>Key Result Tooltip</shortDescription>
+        <value>Resultado Clave</value>
+    </labels>
+    <labels>
+        <fullName>KeyResultTooltip</fullName>
+        <language>fr</language>
+        <protected>false</protected>
+        <shortDescription>Key Result Tooltip</shortDescription>
+        <value>Résultat Clé</value>
+    </labels>
+    <labels>
+        <fullName>KeyResultTooltip</fullName>
+        <language>de</language>
+        <protected>false</protected>
+        <shortDescription>Key Result Tooltip</shortDescription>
+        <value>Schlüsselergebnis</value>
+    </labels>
+</CustomLabels>
